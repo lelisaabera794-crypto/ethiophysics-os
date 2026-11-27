@@ -1,1 +1,0 @@
-# ethiophysics-os
